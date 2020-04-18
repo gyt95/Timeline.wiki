@@ -9,5 +9,7 @@
 
 3、Vue源码学习（尝试通过看源码来复习JS）
 
+Vue3.0 beta快来了！！！
+还要学习vue-router和vuex的源代码
 
 （目前比较感兴趣的是async/await，和webpack打包优化、以及性能API）
